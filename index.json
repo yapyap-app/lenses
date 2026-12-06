@@ -2,75 +2,75 @@
   "lenses": [
     {
       "description": "Extracts action items committed to in a meeting Transcript.",
-      "hash": "sha256:9639b579e197669c00f25ad2ecb7c58e228254ebd40c191527d77f7ddc6c2f04",
+      "hash": "sha256:6e570e1176df5e9455a0884b5c6fe9aed34627fdfd24025208d3f55a9337446e",
       "name": "Actions",
       "path": "actions",
       "updatedAt": "2026-09-02T20:06:07+02:00",
-      "version": "0.5.0"
+      "version": "0.6.0"
     },
     {
       "description": "Turns a client call or workshop into a shareable brief: outcomes, next steps, open items.",
-      "hash": "sha256:feb5bdac27094dd2823c703fd6a2ff5c2176cb3138f9c12ed3c7eaa2ea8fdce9",
+      "hash": "sha256:7dd20f1f0187dc8f32d78af038074b6652214eacab5cc47a939a81ca7ad85bb3",
       "name": "Brief",
       "path": "brief",
-      "updatedAt": "2026-09-02T20:06:07+02:00",
-      "version": "0.2.0"
-    },
-    {
-      "description": "Rebuilds the timeline of events described in a conversation. When, what, who, with sources.",
-      "hash": "sha256:851c0fead440c5cb7ef3659f7f546a700ea6cd7e7c97ddf71ddac40210b170a5",
-      "name": "Chronology",
-      "path": "chronology",
-      "updatedAt": "2026-09-02T20:06:07+02:00",
-      "version": "0.2.0"
-    },
-    {
-      "description": "Extracts Decisions committed to in a meeting Transcript.",
-      "hash": "sha256:b745fcf45b83f02230e1256cdcc1d9a9bac08ee983c656d1af3ae6c72b33dd2a",
-      "name": "Decisions",
-      "path": "decisions",
       "updatedAt": "2026-09-02T20:06:07+02:00",
       "version": "0.3.0"
     },
     {
+      "description": "Rebuilds the timeline of events described in a conversation. When, what, who, with sources.",
+      "hash": "sha256:b7297ebc960273e7999cfa5c2ee716453fdc46db00c57b800b0a58b0072afb9b",
+      "name": "Chronology",
+      "path": "chronology",
+      "updatedAt": "2026-09-02T20:06:07+02:00",
+      "version": "0.3.0"
+    },
+    {
+      "description": "Extracts Decisions committed to in a meeting Transcript.",
+      "hash": "sha256:64691a32f5b19f7920fb62c9bd0db373a7a9bb2172f72609da61800d573e6b3d",
+      "name": "Decisions",
+      "path": "decisions",
+      "updatedAt": "2026-09-02T20:06:07+02:00",
+      "version": "0.4.0"
+    },
+    {
       "description": "Writes meeting minutes: who spoke, what happened, decisions, actions, and open questions.",
-      "hash": "sha256:6f32e303a7af060506b7712ec2322a0cb648480e438adf35d5e7f2bb08e87e0b",
+      "hash": "sha256:fa4973ee0e148459dfd5b0fe11a726b665899b977be35c1f609f75907badcdb3",
       "name": "Meeting minutes",
       "path": "minutes",
-      "updatedAt": "2026-10-05T20:29:36.565Z",
-      "version": "0.1.0"
+      "updatedAt": "2026-10-05T22:43:02+02:00",
+      "version": "0.2.0"
     },
     {
       "description": "Pulls quote-ready, verbatim lines from a recording. Speaker, context, and source per quote.",
-      "hash": "sha256:38193359389865ba4fce7a98df6caf5106b9c0d31a3ca8035bf60d74bd210deb",
+      "hash": "sha256:910fd2a7bc0d5422195086ac6e58a4eb3fa070dae8e77f592ae676d62be68610",
       "name": "Quotes",
       "path": "quotes",
       "updatedAt": "2026-09-02T20:06:07+02:00",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     {
       "description": "Drafts podcast show notes: episode description, chapter outline, and pull quotes.",
-      "hash": "sha256:ffe6c347f4e757d1bf7913f83eed7f396fa72229c79943d41625d89a0eb45996",
+      "hash": "sha256:e7fcef4223e2d038e3a7af3e3179c1dfb5da0e489a5861c2ad62e80be63dfce7",
       "name": "Show notes",
       "path": "show-notes",
-      "updatedAt": "2026-09-02T20:06:07+02:00",
-      "version": "0.2.0"
+      "updatedAt": "2026-09-04T17:03:48+02:00",
+      "version": "0.3.0"
     },
     {
       "description": "Structured headline + framing + body summary of a recorded conversation.",
-      "hash": "sha256:b0d1ab9e28fd89e3dc9ff6df29c4e3a456703b4cd0cf5aefa0f8b8a0488ed2cb",
+      "hash": "sha256:31e868b607831429c052dc990eaf3b1b58c7afbec5f551e15c93df47c39f048f",
       "name": "Summary",
       "path": "summary",
-      "updatedAt": "2026-09-02T20:06:07+02:00",
-      "version": "0.3.1"
+      "updatedAt": "2026-09-02T20:14:46+02:00",
+      "version": "0.4.0"
     },
     {
       "description": "Clusters a conversation into recurring themes, each backed by an exemplar quote.",
-      "hash": "sha256:994fadfb96fa86454bcaf3b0a49d5303f7f486912b8c888ab5d0980c401c5275",
+      "hash": "sha256:9e41a6a3e62c9cf8ec95af7ea9af1004172e37cf65d1f44e313a9ce0c6571c13",
       "name": "Themes",
       "path": "themes",
       "updatedAt": "2026-09-02T20:06:07+02:00",
-      "version": "0.2.0"
+      "version": "0.3.0"
     }
   ],
   "registryId": "yapyap.official"
