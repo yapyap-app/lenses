@@ -2,11 +2,11 @@
   "lenses": [
     {
       "description": "Extracts action items committed to in a meeting Transcript.",
-      "hash": "sha256:6e570e1176df5e9455a0884b5c6fe9aed34627fdfd24025208d3f55a9337446e",
+      "hash": "sha256:0a8e1ec7cff4e3ca26d3acc6249ab1e4f693194e4078cc4f86a60684e0851293",
       "name": "Actions",
       "path": "actions",
-      "updatedAt": "2026-09-02T20:06:07+02:00",
-      "version": "0.6.0"
+      "updatedAt": "2026-12-06T22:51:32+01:00",
+      "version": "0.7.0"
     },
     {
       "description": "Turns a client call or workshop into a shareable brief: outcomes, next steps, open items.",
