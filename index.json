@@ -2,11 +2,11 @@
   "lenses": [
     {
       "description": "Extracts action items committed to in a meeting Transcript.",
-      "hash": "sha256:0a8e1ec7cff4e3ca26d3acc6249ab1e4f693194e4078cc4f86a60684e0851293",
+      "hash": "sha256:fec91e340835b241cfe86cc50c0fb33af8cb14d87e9bb885a6cc4a5752d1c6d9",
       "name": "Actions",
       "path": "actions",
-      "updatedAt": "2026-12-06T22:51:32+01:00",
-      "version": "0.7.0"
+      "updatedAt": "2026-12-10T10:04:27+01:00",
+      "version": "0.8.0"
     },
     {
       "description": "Turns a client call or workshop into a shareable brief: outcomes, next steps, open items.",
@@ -18,27 +18,27 @@
     },
     {
       "description": "Rebuilds the timeline of events described in a conversation. When, what, who, with sources.",
-      "hash": "sha256:b7297ebc960273e7999cfa5c2ee716453fdc46db00c57b800b0a58b0072afb9b",
+      "hash": "sha256:4769c7c8974afebc808d88bac3ab6a3da93eed971f035d2ed75228df0bb50535",
       "name": "Chronology",
       "path": "chronology",
-      "updatedAt": "2026-09-02T20:06:07+02:00",
-      "version": "0.3.0"
-    },
-    {
-      "description": "Extracts Decisions committed to in a meeting Transcript.",
-      "hash": "sha256:64691a32f5b19f7920fb62c9bd0db373a7a9bb2172f72609da61800d573e6b3d",
-      "name": "Decisions",
-      "path": "decisions",
-      "updatedAt": "2026-09-02T20:06:07+02:00",
+      "updatedAt": "2026-12-06T22:51:32+01:00",
       "version": "0.4.0"
     },
     {
+      "description": "Extracts Decisions committed to in a meeting Transcript.",
+      "hash": "sha256:fe79ffc5397b9c30ba15cbc121d8bed6eee8b6fa826bf248a965fb3405fba7d9",
+      "name": "Decisions",
+      "path": "decisions",
+      "updatedAt": "2026-12-06T22:51:32+01:00",
+      "version": "0.5.0"
+    },
+    {
       "description": "Writes meeting minutes: who spoke, what happened, decisions, actions, and open questions.",
-      "hash": "sha256:fa4973ee0e148459dfd5b0fe11a726b665899b977be35c1f609f75907badcdb3",
+      "hash": "sha256:463daf1829193b367a4defdcf753f13f82923717ae2bc9f2ecd74aa269b3c8d3",
       "name": "Meeting minutes",
       "path": "minutes",
-      "updatedAt": "2026-10-05T22:43:02+02:00",
-      "version": "0.2.0"
+      "updatedAt": "2026-12-06T22:51:32+01:00",
+      "version": "0.3.0"
     },
     {
       "description": "Pulls quote-ready, verbatim lines from a recording. Speaker, context, and source per quote.",
