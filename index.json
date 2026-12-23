@@ -58,11 +58,11 @@
     },
     {
       "description": "Structured headline + framing + body summary of a recorded conversation.",
-      "hash": "sha256:31e868b607831429c052dc990eaf3b1b58c7afbec5f551e15c93df47c39f048f",
+      "hash": "sha256:9b72a35d469bac93fa87c728b8f1b02f93d6b1efeafae415f6f38236d1691805",
       "name": "Summary",
       "path": "summary",
-      "updatedAt": "2026-09-02T20:14:46+02:00",
-      "version": "0.4.0"
+      "updatedAt": "2026-12-23T11:26:34+01:00",
+      "version": "0.5.0"
     },
     {
       "description": "Clusters a conversation into recurring themes, each backed by an exemplar quote.",
